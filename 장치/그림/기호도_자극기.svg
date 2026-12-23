@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <title>STSY stimulator circuit</title>
+  <desc>Connectivity-equivalent explanatory schematic of stsy_stim_data.py, 2026-11-04 drawing. Arduino Nano pins D4-D5 drive 220 ohm and D6-D7 drive 1 kilohm resistors; the four resistor ends meet at S+. Which pins are HIGH sets the level (8 voltages); the others stay LOW. 100 kilohm / 1 kilohm divider from S+ to M-Track Duo input 2. No dial. Push button D8 to GND. Three AA cells on the Nano 5V pin.</desc>
+  <defs>
+    <g id="gnd" stroke="#23333f" stroke-width="3" fill="none">
+      <path d="M0,0 V14 M-19,14 H19 M-12,23 H12 M-5,32 H5"/>
+    </g>
+    <g id="terminal" stroke="#23333f" stroke-width="3" fill="white"><circle r="6"/></g>
+    <g id="junction" fill="#23333f"><circle r="5"/></g>
+    <g id="battery3" stroke="#23333f" stroke-width="3" fill="none">
+      <path d="M0,0 H15 M15,-14 V14 M30,-29 V29 M30,0 H55 M55,-14 V14 M70,-29 V29 M70,0 H95 M95,-14 V14 M110,-29 V29 M110,0 H125"/>
+    </g>
+    <g id="hres" stroke="#23333f" stroke-width="3" fill="white"><rect x="0" y="-13" width="66" height="26"/></g>
+  </defs>
+  <rect width="1800" height="1200" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23333f">
+    <text x="80" y="75" font-size="39" font-weight="bold">STSY  Stimulator circuit</text>
+    <text x="80" y="117" font-size="21" fill="#617583">Arduino Nano · four pin resistors in parallel · 3 × AA on the 5V pin</text>
+    <text x="1718" y="75" font-size="17" text-anchor="end" fill="#617583">EXPLANATORY SCHEMATIC</text>
+    <text x="1718" y="105" font-size="17" text-anchor="end" fill="#617583">Stimulator drawing / 2026-11-04</text>
+    <path d="M80,147 H1720" stroke="#d6dfe6" stroke-width="2"/>
+
+    <text x="110" y="208" font-size="23" font-weight="bold">Pulse source</text>
+    <text x="110" y="237" font-size="18" fill="#617583">Level = which pins are HIGH (8 voltages, 0.41–4.50 V open circuit). The other pins stay LOW.</text>
+    <text x="1060" y="208" font-size="23" font-weight="bold">Electrodes and input 2 monitor</text>
+
+    <!-- Arduino Nano, abstracted. Only the pins this board uses are drawn. -->
+    <rect x="110" y="270" width="270" height="490" rx="6" fill="#f7fafc" stroke="#23333f" stroke-width="3.5"/>
+    <text x="150" y="335" font-size="28" font-weight="bold">Arduino</text>
+    <text x="150" y="368" font-size="28" font-weight="bold">Nano</text>
+    <text x="150" y="400" font-size="17" fill="#617583">ATmega328P</text>
+    <text x="150" y="455" font-size="16" fill="#617583">D4–D7 switch together</text>
+    <text x="150" y="478" font-size="16" fill="#617583">(one PORTD write)</text>
+    <text x="150" y="530" font-size="16" fill="#617583">Pulse width = PULSE_US</text>
+    <text x="150" y="553" font-size="16" fill="#617583">(main: 5 ms)</text>
+
+    <text x="365" y="327" font-size="20" font-weight="bold" text-anchor="end">D4</text>
+    <text x="365" y="387" font-size="20" font-weight="bold" text-anchor="end">D5</text>
+    <text x="365" y="447" font-size="20" font-weight="bold" text-anchor="end">D6</text>
+    <text x="365" y="507" font-size="20" font-weight="bold" text-anchor="end">D7</text>
+    <text x="365" y="587" font-size="20" text-anchor="end">D8</text>
+
+    <!-- R1-R4: one resistor per pin; only the far ends meet. -->
+    <path d="M380,320 H560 M626,320 H760 M380,380 H560 M626,380 H760 M380,440 H560 M626,440 H760 M380,500 H560 M626,500 H760 M760,320 V500" fill="none" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#hres" x="560" y="320"/>
+    <use xlink:href="#hres" x="560" y="380"/>
+    <use xlink:href="#hres" x="560" y="440"/>
+    <use xlink:href="#hres" x="560" y="500"/>
+    <text x="593" y="298" font-size="19" text-anchor="middle">R1  220 Ω</text>
+    <text x="593" y="358" font-size="19" text-anchor="middle">R2  220 Ω</text>
+    <text x="593" y="418" font-size="19" text-anchor="middle">R3  1 kΩ</text>
+    <text x="593" y="478" font-size="19" text-anchor="middle">R4  1 kΩ</text>
+    <use xlink:href="#junction" x="760" y="320"/>
+    <use xlink:href="#junction" x="760" y="380"/>
+    <use xlink:href="#junction" x="760" y="440"/>
+    <use xlink:href="#junction" x="760" y="500"/>
+    <text x="790" y="300" font-size="17" fill="#617583">R(out) = 1/(2/220 + 2/1000) ≈ 90 Ω</text>
+    <text x="790" y="325" font-size="17" fill="#617583">V(open) = 4.5 V × ΣG(HIGH) / ΣG(all)</text>
+
+    <!-- S+ node. No separate series resistor: each pin resistor limits its own current. -->
+    <path d="M760,410 H1150" fill="none" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#junction" x="760" y="410"/>
+    <text x="1000" y="398" font-size="22" font-weight="bold">S+</text>
+
+    <!-- Electrode pair. -->
+    <rect x="1170" y="330" width="230" height="200" rx="6" fill="none" stroke="#a5b3bd" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="1190" y="365" font-size="21" font-weight="bold">Stimulus pair</text>
+    <text x="1190" y="393" font-size="16" fill="#617583">silver wire on the worm</text>
+    <text x="1190" y="440" font-size="16">+ entry side</text>
+    <text x="1190" y="468" font-size="16">− recording side</text>
+    <text x="1190" y="505" font-size="16" fill="#617583">pair spacing 3 mm</text>
+    <use xlink:href="#terminal" x="1150" y="410"/>
+    <path d="M1150,490 H1080 V520" fill="none" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#terminal" x="1150" y="490"/>
+    <text x="1135" y="478" font-size="22" font-weight="bold" text-anchor="end">S−</text>
+    <use xlink:href="#gnd" x="1080" y="520"/>
+
+    <!-- Input 2 divider from S+: the recorded voltage is the one actually on the electrodes. -->
+    <use xlink:href="#junction" x="900" y="410"/>
+    <path d="M900,410 V470 M900,536 V620 M900,620 V650 M900,716 V745" fill="none" stroke="#23333f" stroke-width="3"/>
+    <rect x="887" y="470" width="26" height="66" fill="white" stroke="#23333f" stroke-width="3"/>
+    <text x="935" y="498" font-size="22">Rd1</text>
+    <text x="935" y="528" font-size="22">100 kΩ</text>
+    <use xlink:href="#junction" x="900" y="620"/>
+    <text x="880" y="612" font-size="20" text-anchor="end">M</text>
+    <rect x="887" y="650" width="26" height="66" fill="white" stroke="#23333f" stroke-width="3"/>
+    <text x="935" y="678" font-size="22">Rd2</text>
+    <text x="935" y="708" font-size="22">1 kΩ</text>
+    <use xlink:href="#gnd" x="900" y="745"/>
+    <text x="935" y="760" font-size="17" fill="#617583">M = S+ / 101</text>
+
+    <!-- 3.5 mm breakout and M-Track Duo input 2. -->
+    <path d="M900,620 H1250" fill="none" stroke="#23333f" stroke-width="3"/>
+    <rect x="1215" y="565" width="100" height="245" fill="none" stroke="#a5b3bd" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="1265" y="553" font-size="20" text-anchor="middle">J1  3.5 mm</text>
+    <use xlink:href="#terminal" x="1250" y="620"/>
+    <text x="1265" y="645" font-size="15">T / TIP</text>
+    <path d="M1256,620 H1520" fill="none" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#terminal" x="1250" y="690"/>
+    <use xlink:href="#terminal" x="1250" y="730"/>
+    <use xlink:href="#terminal" x="1250" y="770"/>
+    <text x="1265" y="685" font-size="15">RING1</text>
+    <text x="1265" y="725" font-size="15">RING2</text>
+    <text x="1265" y="765" font-size="15">SLEEVE</text>
+    <path d="M1256,690 H1360 V800 M1256,730 H1360 M1256,770 H1520" fill="none" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#junction" x="1360" y="730"/>
+    <use xlink:href="#junction" x="1360" y="770"/>
+    <use xlink:href="#gnd" x="1360" y="800"/>
+    <rect x="1520" y="560" width="170" height="250" fill="#f7fafc" stroke="#23333f" stroke-width="2"/>
+    <text x="1605" y="590" font-size="20" font-weight="bold" text-anchor="middle">M-Track Duo</text>
+    <text x="1605" y="615" font-size="17" text-anchor="middle">INPUT 2</text>
+    <text x="1530" y="645" font-size="15">TIP</text>
+    <text x="1605" y="690" font-size="18" text-anchor="middle">LINE</text>
+    <text x="1605" y="718" font-size="18" text-anchor="middle" fill="#b0453d">+48 V OFF</text>
+    <text x="1530" y="762" font-size="15">SLEEVE</text>
+    <text x="1605" y="840" font-size="17" text-anchor="middle" fill="#b0453d">Shares ground: NOT isolated</text>
+
+    <!-- Push button: D8 (INPUT_PULLUP) to GND. -->
+    <path d="M380,580 H560 M640,580 H690 V605" fill="none" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#terminal" x="566" y="580"/>
+    <use xlink:href="#terminal" x="634" y="580"/>
+    <path d="M566,566 L630,548 M600,548 V530 M588,530 H612" fill="none" stroke="#23333f" stroke-width="3"/>
+    <text x="600" y="618" font-size="17" text-anchor="middle" fill="#617583">push button</text>
+    <use xlink:href="#gnd" x="690" y="605"/>
+
+    <!-- No dial (2026-11-04): the sketch steps through the levels. -->
+    <text x="400" y="700" font-size="17" fill="#617583">No dial — the sketch sets the level sequence.</text>
+
+    <path d="M80,880 H1720" stroke="#d6dfe6" stroke-width="2"/>
+
+    <!-- Supply. -->
+    <text x="110" y="935" font-size="23" font-weight="bold">Battery supply</text>
+    <text x="110" y="964" font-size="18" fill="#617583">One 3-cell pack straight to the 5V pin. VIN is not used.</text>
+    <path d="M150,1040 H215 M340,1040 H420" fill="none" stroke="#735a98" stroke-width="3"/>
+    <use xlink:href="#battery3" x="215" y="1040"/>
+    <text x="278" y="1004" font-size="20" text-anchor="middle">1.5 V × 3</text>
+    <path d="M150,1040 V1060" fill="none" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#gnd" x="150" y="1060"/>
+    <use xlink:href="#terminal" x="420" y="1040"/>
+    <text x="440" y="1047" font-size="22" fill="#735a98">Nano 5V  +4.5 V</text>
+    <text x="330" y="1078" font-size="22" fill="#735a98">+</text>
+    <text x="220" y="1078" font-size="22" fill="#735a98">−</text>
+
+    <!-- Operating limits. -->
+    <text x="780" y="935" font-size="23" font-weight="bold">Limits</text>
+    <text x="780" y="975" font-size="18">Each pin needs its own resistor. Never join bare GPIO pins.</text>
+    <text x="780" y="1005" font-size="18">Shorted electrodes: ≈ 20 mA per HIGH 220 Ω pin, ≈ 4.5 mA per 1 kΩ pin.</text>
+    <text x="780" y="1035" font-size="18">No capacitor on S+. Maximum is the battery voltage — no boost.</text>
+    <text x="780" y="1065" font-size="18">USB unplugged during experiments. Never 9 V or 6 × AA on 5V.</text>
+
+    <path d="M80,1110 H1720" stroke="#d6dfe6" stroke-width="2"/>
+    <text x="80" y="1145" font-size="16" fill="#617583">All ground symbols mean the same Nano GND / lower GND rail. Probe IDs, breadboard jumpers and Nano internals are omitted.</text>
+    <text x="80" y="1172" font-size="16" fill="#617583">Source: stsy_stim_data.py. Connectivity checked against that drawing; physical wiring and stimulation still require bench checks.</text>
+  </g>
+</svg>

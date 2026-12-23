@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <title>STSY single-channel AD623 module recording circuit</title>
+  <desc>Connectivity-equivalent explanatory schematic of stsy_1ch_data.py, 2026-09-09 drawing. Two 1 megohm bias return resistors, 0.47 microfarad AC coupling capacitor, two 0.1 microfarad supply bypass capacitors, two series 4.5 V battery packs, REF and module ground at the midpoint, and an unbalanced connection to M-Track Duo input 1. Module internals are not specified.</desc>
+  <defs>
+    <g id="gnd" stroke="#23333f" stroke-width="3" fill="none">
+      <path d="M0,0 V14 M-19,14 H19 M-12,23 H12 M-5,32 H5"/>
+    </g>
+    <g id="terminal" stroke="#23333f" stroke-width="3" fill="white"><circle r="6"/></g>
+    <g id="junction" fill="#23333f"><circle r="5"/></g>
+    <g id="battery3" stroke="#23333f" stroke-width="3" fill="none">
+      <path d="M0,0 H15 M15,-14 V14 M30,-29 V29 M30,0 H55 M55,-14 V14 M70,-29 V29 M70,0 H95 M95,-14 V14 M110,-29 V29 M110,0 H125"/>
+    </g>
+    <g id="vcap" stroke="#23333f" stroke-width="3" fill="none">
+      <path d="M0,0 V38 M-25,38 H25 M-25,52 H25 M0,52 V92"/>
+    </g>
+  </defs>
+  <rect width="1800" height="1200" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23333f">
+    <text x="80" y="75" font-size="39" font-weight="bold">STSY  Single-channel recording circuit</text>
+    <text x="80" y="117" font-size="21" fill="#617583">AD623 module · bipolar battery supply · one differential input pair</text>
+    <text x="1718" y="75" font-size="17" text-anchor="end" fill="#617583">EXPLANATORY SCHEMATIC</text>
+    <text x="1718" y="105" font-size="17" text-anchor="end" fill="#617583">1-channel drawing / 2026-09-09</text>
+    <path d="M80,147 H1720" stroke="#d6dfe6" stroke-width="2"/>
+
+    <text x="110" y="208" font-size="23" font-weight="bold">Recording electrodes</text>
+    <text x="110" y="237" font-size="18" fill="#617583">A-B spacing: 5 mm in the planned experiment</text>
+    <text x="1210" y="208" font-size="23" font-weight="bold">Output connection</text>
+
+    <!-- Input nodes. Both are recording inputs, not ground. -->
+    <path d="M125,330 H680 M125,570 H680" fill="none" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#terminal" x="125" y="330"/>
+    <use xlink:href="#terminal" x="125" y="570"/>
+    <text x="104" y="317" font-size="27" font-weight="bold" text-anchor="end">A</text>
+    <text x="104" y="557" font-size="27" font-weight="bold" text-anchor="end">B</text>
+    <text x="582" y="313" font-size="20">IN+</text>
+    <text x="582" y="553" font-size="20">IN−</text>
+
+    <!-- Rb1: IN+ to GND; Rb2: IN- to GND. IEC rectangular resistors. -->
+    <use xlink:href="#junction" x="350" y="330"/>
+    <path d="M350,330 V386 M350,452 V480" stroke="#23333f" stroke-width="3" fill="none"/>
+    <rect x="337" y="386" width="26" height="66" fill="white" stroke="#23333f" stroke-width="3"/>
+    <text x="385" y="414" font-size="22">Rb1</text>
+    <text x="385" y="444" font-size="22">1 MΩ</text>
+    <use xlink:href="#gnd" x="350" y="480"/>
+    <text x="350" y="539" font-size="17" text-anchor="middle" fill="#617583">0 V</text>
+
+    <use xlink:href="#junction" x="505" y="570"/>
+    <path d="M505,570 V625 M505,691 V720" stroke="#23333f" stroke-width="3" fill="none"/>
+    <rect x="492" y="625" width="26" height="66" fill="white" stroke="#23333f" stroke-width="3"/>
+    <text x="542" y="655" font-size="22">Rb2</text>
+    <text x="542" y="685" font-size="22">1 MΩ</text>
+    <use xlink:href="#gnd" x="505" y="720"/>
+    <text x="505" y="780" font-size="17" text-anchor="middle" fill="#617583">0 V</text>
+
+    <!-- Body-reference electrode. -->
+    <path d="M125,733 H245 V754" stroke="#23333f" stroke-width="3" fill="none"/>
+    <use xlink:href="#terminal" x="125" y="733"/>
+    <text x="104" y="720" font-size="27" font-weight="bold" text-anchor="end">G</text>
+    <text x="123" y="705" font-size="18" fill="#617583">Reference electrode</text>
+    <use xlink:href="#gnd" x="245" y="754"/>
+
+    <!-- Instrumentation amplifier symbol; module internals intentionally abstracted. -->
+    <path d="M680,240 L1040,460 L680,680 Z" stroke="#23333f" stroke-width="3.5" fill="#f7fafc"/>
+    <text x="704" y="341" font-size="33">+</text>
+    <text x="704" y="581" font-size="33">−</text>
+    <text x="805" y="419" font-size="30" font-weight="bold" text-anchor="middle">AD623</text>
+    <text x="805" y="452" font-size="20" text-anchor="middle">module</text>
+    <text x="805" y="492" font-size="17" text-anchor="middle">Onboard gain trim</text>
+
+    <path d="M820,325.556 V184" stroke="#735a98" stroke-width="3" fill="none"/>
+    <use xlink:href="#terminal" x="820" y="184"/>
+    <text x="820" y="174" font-size="22" text-anchor="middle" fill="#735a98">V+  +4.5 V</text>
+    <text x="837" y="275" font-size="20" fill="#735a98">+VS</text>
+    <path d="M820,594.444 V746" stroke="#735a98" stroke-width="3" fill="none"/>
+    <use xlink:href="#terminal" x="820" y="746"/>
+    <text x="838" y="656" font-size="20" fill="#735a98">−VS</text>
+    <text x="820" y="782" font-size="22" text-anchor="middle" fill="#735a98">V−  −4.5 V</text>
+
+    <path d="M955,511.944 V625" stroke="#23333f" stroke-width="3" fill="none"/>
+    <text x="975" y="586" font-size="20">REF</text>
+    <use xlink:href="#gnd" x="955" y="625"/>
+    <text x="976" y="682" font-size="18" fill="#617583">Module GND pins also connect to 0 V</text>
+
+    <!-- Output AC coupling, without an invented load resistor. -->
+    <path d="M1040,460 H1170 M1186,460 H1380 M1170,430 V490 M1186,430 V490" stroke="#23333f" stroke-width="3" fill="none"/>
+    <text x="1053" y="441" font-size="18">OUT</text>
+    <text x="1178" y="366" font-size="22" text-anchor="middle">Cout</text>
+    <text x="1178" y="396" font-size="22" text-anchor="middle">0.47 µF (474)</text>
+    <text x="1178" y="421" font-size="16" text-anchor="middle" fill="#617583">non-polarized</text>
+
+    <!-- Four physical contacts, explicitly tied as in the current breadboard. -->
+    <rect x="1360" y="304" width="153" height="374" rx="0" fill="none" stroke="#aab9c3" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="1436" y="341" font-size="22" text-anchor="middle">J1</text>
+    <text x="1436" y="370" font-size="18" text-anchor="middle">3.5 mm</text>
+    <text x="1436" y="396" font-size="18" text-anchor="middle">TRRS breakout</text>
+    <use xlink:href="#terminal" x="1380" y="460"/>
+    <text x="1396" y="446" font-size="17">T / TIP</text>
+    <path d="M1386,460 H1590" stroke="#23333f" stroke-width="3" fill="none"/>
+    <use xlink:href="#terminal" x="1380" y="548"/>
+    <use xlink:href="#terminal" x="1380" y="598"/>
+    <use xlink:href="#terminal" x="1380" y="648"/>
+    <text x="1396" y="535" font-size="17">RING1</text>
+    <text x="1396" y="585" font-size="17">RING2</text>
+    <text x="1396" y="635" font-size="17">SLEEVE</text>
+    <path d="M1386,548 H1535 V648 H1590 M1386,598 H1535 M1386,648 H1535 M1535,648 V702" stroke="#23333f" stroke-width="3" fill="none"/>
+    <use xlink:href="#junction" x="1535" y="598"/>
+    <use xlink:href="#junction" x="1535" y="648"/>
+    <use xlink:href="#gnd" x="1535" y="702"/>
+
+    <rect x="1590" y="360" width="165" height="325" fill="#f7fafc" stroke="#23333f" stroke-width="2"/>
+    <text x="1672" y="394" font-size="21" font-weight="bold" text-anchor="middle">M-Track Duo</text>
+    <text x="1672" y="424" font-size="18" text-anchor="middle">INPUT 1</text>
+    <text x="1604" y="467" font-size="16">6.35 mm TIP</text>
+    <text x="1672" y="520" font-size="20" text-anchor="middle">INST</text>
+    <text x="1672" y="552" font-size="20" text-anchor="middle" fill="#a33e39">+48 V OFF</text>
+    <text x="1672" y="581" font-size="16" text-anchor="middle">Start at min. gain</text>
+    <text x="1604" y="655" font-size="16">SLEEVE</text>
+    <text x="1672" y="725" font-size="18" text-anchor="middle">USB to computer</text>
+    <text x="1300" y="778" font-size="17" text-anchor="middle" fill="#617583">Unbalanced mono cable. With a 6.35 mm TRS plug, also ground its ring.</text>
+
+    <!-- Power circuit is placed separately and connected by named power nets. -->
+    <path d="M80,825 H1720" stroke="#d6dfe6" stroke-width="2"/>
+    <text x="105" y="875" font-size="24" font-weight="bold">Battery supply</text>
+    <text x="925" y="875" font-size="24" font-weight="bold">Supply bypass capacitors</text>
+    <text x="105" y="907" font-size="18" fill="#617583">Two 3-cell packs in series. Their junction is 0 V.</text>
+    <path d="M125,990 H235 M360,990 H435 M435,990 H555 M680,990 H780" stroke="#23333f" stroke-width="3" fill="none"/>
+    <use xlink:href="#battery3" x="235" y="990"/>
+    <use xlink:href="#battery3" x="555" y="990"/>
+    <use xlink:href="#terminal" x="125" y="990"/>
+    <use xlink:href="#terminal" x="780" y="990"/>
+    <use xlink:href="#junction" x="435" y="990"/>
+    <path d="M435,990 V1024" stroke="#23333f" stroke-width="3"/>
+    <use xlink:href="#gnd" x="435" y="1024"/>
+    <text x="125" y="957" font-size="22" text-anchor="middle" fill="#735a98">V−</text>
+    <text x="780" y="957" font-size="22" text-anchor="middle" fill="#735a98">V+</text>
+    <text x="125" y="1040" font-size="21" text-anchor="middle" fill="#735a98">−4.5 V</text>
+    <text x="780" y="1040" font-size="21" text-anchor="middle" fill="#735a98">+4.5 V</text>
+    <text x="298" y="942" font-size="20" text-anchor="middle">B−: 1.5 V × 3</text>
+    <text x="618" y="942" font-size="20" text-anchor="middle">B+: 1.5 V × 3</text>
+    <text x="216" y="998" font-size="22">−</text><text x="366" y="998" font-size="22">+</text>
+    <text x="536" y="998" font-size="22">−</text><text x="686" y="998" font-size="22">+</text>
+    <text x="435" y="1090" font-size="18" text-anchor="middle">0 V midpoint</text>
+
+    <use xlink:href="#terminal" x="955" y="950"/>
+    <use xlink:href="#vcap" x="955" y="950"/>
+    <use xlink:href="#gnd" x="955" y="1042"/>
+    <text x="955" y="931" font-size="22" text-anchor="middle" fill="#735a98">V+</text>
+    <text x="1005" y="987" font-size="20">Cd+</text>
+    <text x="1005" y="1017" font-size="20">0.1 µF (104)</text>
+    <use xlink:href="#terminal" x="1305" y="950"/>
+    <use xlink:href="#vcap" x="1305" y="950"/>
+    <use xlink:href="#gnd" x="1305" y="1042"/>
+    <text x="1305" y="931" font-size="22" text-anchor="middle" fill="#735a98">V−</text>
+    <text x="1355" y="987" font-size="20">Cd−</text>
+    <text x="1355" y="1017" font-size="20">0.1 µF (104)</text>
+    <text x="925" y="1100" font-size="18" fill="#617583">Place close to the module supply pins. Matching V+/V− labels are connected.</text>
+
+    <path d="M80,1122 H1720" stroke="#d6dfe6" stroke-width="2"/>
+    <text x="80" y="1153" font-size="17" fill="#617583">All ground symbols mean the same 0 V midpoint, not protective earth. Probe IDs, breadboard jumpers and unknown module internals are omitted.</text>
+    <text x="80" y="1182" font-size="17" fill="#617583">Source: stsy_1ch_data.py. Connectivity checked against that drawing; physical wiring, cable contacts and analog operation still require bench checks.</text>
+  </g>
+</svg>

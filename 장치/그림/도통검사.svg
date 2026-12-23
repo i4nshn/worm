@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<g font-family="DejaVu Sans, Noto Sans CJK KR, sans-serif">
+<rect x="0" y="0" width="297" height="210" rx="1" fill="white" stroke="none" stroke-width="0.25"/>
+<text x="12" y="14" font-size="5.4" fill="#172c3b" font-weight="400" text-anchor="start">STSY | 도통 검사 — 멀티미터 대신 자극기 나노로</text>
+<text x="12" y="21" font-size="2.9" fill="#526674" font-weight="400" text-anchor="start">탐침 = 새로 꽂는 수–수 점퍼선 두 가닥(전극 아님). 선 · 구멍이 이어졌는지 L LED 로 본다. 검사 때만 꽂고 끝나면 뽑는다.</text>
+<text x="285" y="14" font-size="2.6" fill="#526674" font-weight="400" text-anchor="end">A4 가로 / 1장 · 2026-11-14</text>
+<text x="12" y="32" font-size="4" fill="#172c3b" font-weight="400" text-anchor="start">① 자극기 보드에 점퍼 두 가닥을 꽂는다</text>
+<rect x="10" y="38" width="82" height="56" rx="2" fill="#f7f8fa" stroke="#bcc8d0" stroke-width="0.4"/>
+<rect x="25.799999999999997" y="42" width="50.39999999999999" height="19" rx="1.2" fill="#2b4c63" stroke="#17303f" stroke-width="0.4"/>
+<text x="50.99999999999999" y="50" font-size="2.8" fill="white" font-weight="400" text-anchor="middle">아두이노 나노 (아래쪽 핀만)</text>
+<circle cx="66.4" cy="56" r="1.3" fill="#e8912d"/>
+<text x="64.2" y="57" font-size="2.4" fill="#ffd29b" font-weight="400" text-anchor="end">L LED</text>
+<rect x="15.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="15.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="15.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="16" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">0</text>
+<rect x="22.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="22.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="22.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="23" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">1</text>
+<rect x="29.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="29.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="29.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="30" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">2</text>
+<rect x="36.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="36.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="36.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="37" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">3</text>
+<rect x="43.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="43.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="43.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="44" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">4</text>
+<rect x="50.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="50.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="51" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">5</text>
+<rect x="57.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="57.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="57.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="58" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">6</text>
+<rect x="64.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="64.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="64.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="65" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">7</text>
+<rect x="71.3" y="65.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="71.3" y="72.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="71.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<text x="72" y="81" font-size="2.4" fill="#526674" font-weight="400" text-anchor="middle">8</text>
+<polyline points="14,86 74,86" fill="none" stroke="#dae1e8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="15.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="22.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="29.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="36.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="43.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="57.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="64.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<rect x="71.3" y="85.3" width="1.4" height="1.4" rx="0.2" fill="#9eabb5" stroke="none" stroke-width="0.25"/>
+<circle cx="30" cy="66" r="1.1" fill="#dfc574"/>
+<text x="30" y="63.6" font-size="2.2" fill="#b9cdd9" font-weight="400" text-anchor="middle">D13</text>
+<circle cx="37" cy="66" r="1.1" fill="#dfc574"/>
+<text x="37" y="63.6" font-size="2.2" fill="#b9cdd9" font-weight="400" text-anchor="middle">3V3</text>
+<circle cx="44" cy="66" r="1.1" fill="#dfc574"/>
+<text x="44" y="63.6" font-size="2.2" fill="#b9cdd9" font-weight="400" text-anchor="middle">REF</text>
+<circle cx="51" cy="66" r="1.1" fill="#a7352c"/>
+<text x="51" y="63.6" font-size="2.2" fill="#cf187d" font-weight="400" text-anchor="middle">A0</text>
+<circle cx="58" cy="66" r="1.1" fill="#dfc574"/>
+<text x="58" y="63.6" font-size="2.2" fill="#b9cdd9" font-weight="400" text-anchor="middle">A1</text>
+<circle cx="65" cy="66" r="1.1" fill="#dfc574"/>
+<text x="65" y="63.6" font-size="2.2" fill="#b9cdd9" font-weight="400" text-anchor="middle">A2</text>
+<circle cx="72" cy="66" r="1.1" fill="#dfc574"/>
+<text x="72" y="63.6" font-size="2.2" fill="#b9cdd9" font-weight="400" text-anchor="middle">A3</text>
+<text x="12.5" y="66.9" font-size="2.4" fill="#526674" font-weight="400" text-anchor="start">I</text>
+<text x="12.5" y="73.9" font-size="2.4" fill="#526674" font-weight="400" text-anchor="start">J</text>
+<text x="75" y="86.9" font-size="2.4" fill="#526674" font-weight="400" text-anchor="start">GND 레일</text>
+<circle cx="51" cy="73" r="1.3" fill="#cf187d"/>
+<polyline points="51,73 51,104" fill="none" stroke="white" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="51,73 51,104" fill="none" stroke="#cf187d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="49.7" y="104" width="2.6" height="5" rx="0.4" fill="#cf187d" stroke="none" stroke-width="0.25"/>
+<polyline points="51,109 51,112" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="53.4" y="108" font-size="3" fill="#cf187d" font-weight="400" text-anchor="start">탐침 1</text>
+<text x="53.4" y="112" font-size="2.4" fill="#526674" font-weight="400" text-anchor="start">5J 에 꽂음</text>
+<circle cx="37" cy="86" r="1.3" fill="#cf187d"/>
+<polyline points="37,86 37,104" fill="none" stroke="white" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="37,86 37,104" fill="none" stroke="#cf187d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="35.7" y="104" width="2.6" height="5" rx="0.4" fill="#cf187d" stroke="none" stroke-width="0.25"/>
+<polyline points="37,109 37,112" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34.6" y="108" font-size="3" fill="#cf187d" font-weight="400" text-anchor="end">탐침 2</text>
+<text x="34.6" y="112" font-size="2.4" fill="#526674" font-weight="400" text-anchor="end">3BG 에 꽂음</text>
+<text x="12" y="122" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">탐침 1 = 5J(A0 핀 바로 아래) · 탐침 2 = 3BG(GND 레일).</text>
+<text x="12" y="126.5" font-size="2.6" fill="#a7352c" font-weight="400" text-anchor="start">흔한 수–수 점퍼선이다. 지렁이 전극이 아니다. 빈 끝이 탐침이다.</text>
+<text x="104" y="32" font-size="4" fill="#172c3b" font-weight="400" text-anchor="start">② 두 끝을 맞대 본다</text>
+<rect x="104" y="38" width="76" height="56" rx="2" fill="#fdf0f6" stroke="#cf187d" stroke-width="0.35"/>
+<polyline points="130,44 130,62" fill="none" stroke="#cf187d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="128.7" y="62" width="2.6" height="5" rx="0.4" fill="#cf187d" stroke="none" stroke-width="0.25"/>
+<polyline points="130,67 130,70" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="154,44 154,62" fill="none" stroke="#cf187d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="152.7" y="62" width="2.6" height="5" rx="0.4" fill="#cf187d" stroke="none" stroke-width="0.25"/>
+<polyline points="154,67 154,70" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130" y="42" font-size="2.6" fill="#cf187d" font-weight="400" text-anchor="middle">탐침 1</text>
+<text x="154" y="42" font-size="2.6" fill="#cf187d" font-weight="400" text-anchor="middle">탐침 2</text>
+<polyline points="130,70 142,76 154,70" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="142" y="81" font-size="2.5" fill="#526674" font-weight="400" text-anchor="middle">금속 끝끼리 닿게</text>
+<circle cx="170" cy="86" r="3" fill="#e8912d" stroke="#b5651d" stroke-width=".4"/>
+<text x="165" y="87" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="end">L LED 켜짐 →</text>
+<text x="104" y="102.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">자극기를 AA 로 켜 둔다(USB 는 뺀다).</text>
+<text x="104" y="106.4" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">쏘지 않는 동안 L LED 가 표시다.</text>
+<text x="104" y="110.8" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">켜지면 검사기가 정상이다.</text>
+<text x="104" y="115.2" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">켜짐 = 약 1–3 kΩ 아래로 이어짐 · 1 MΩ 은 꺼짐.</text>
+<text x="196" y="32" font-size="4" fill="#172c3b" font-weight="400" text-anchor="start">③ 재고 싶은 두 곳에 댄다 — 예: G 선</text>
+<rect x="196" y="38" width="90" height="56" rx="2" fill="#f7f8fa" stroke="#bcc8d0" stroke-width="0.4"/>
+<polyline points="214,46 214,80" fill="none" stroke="#9aa3a8" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="214" cy="45" r="2.0" fill="#d9dde0"/>
+<text x="214" y="86" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="middle">G 선 끝의 집게</text>
+<text x="214" y="90" font-size="2.2" fill="#526674" font-weight="400" text-anchor="middle">(흰 선 · 자극− 핀에 물리는 쪽)</text>
+<polyline points="214,46 226,52 226,70 263,70 263,60.5" fill="none" stroke="#c5c9cc" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.5 1"/>
+<text x="242" y="74" font-size="2.2" fill="#526674" font-weight="400" text-anchor="middle">흰 선 → 기록 보드 21BG</text>
+<polyline points="204,60 204,76" fill="none" stroke="#cf187d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="202.7" y="76" width="2.6" height="5" rx="0.4" fill="#cf187d" stroke="none" stroke-width="0.25"/>
+<polyline points="204,81 204,84" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="204,84 212.5,80" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="202" y="58" font-size="2.6" fill="#cf187d" font-weight="400" text-anchor="middle">탐침 1</text>
+<rect x="256" y="50" width="28" height="12" rx="1" fill="#eef2f5" stroke="#bcc8d0" stroke-width="0.3"/>
+<text x="270" y="48" font-size="2.3" fill="#172c3b" font-weight="400" text-anchor="middle">기록 보드 (둘 다 GND)</text>
+<circle cx="263" cy="56" r="1.1" fill="#c5c9cc"/>
+<text x="263" y="54" font-size="2.0" fill="#526674" font-weight="400" text-anchor="middle">21BG</text>
+<rect x="274.5" y="54.5" width="3" height="3" transform="rotate(45 276 56)" fill="none" stroke="#cf187d" stroke-width=".5"/>
+<text x="276" y="54" font-size="2.0" fill="#cf187d" font-weight="400" text-anchor="middle">P0 12TG</text>
+<polyline points="276,66 276,82" fill="none" stroke="#cf187d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="274.7" y="82" width="2.6" height="5" rx="0.4" fill="#cf187d" stroke="none" stroke-width="0.25"/>
+<polyline points="276,87 276,90" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="276,66 276,57.5" fill="none" stroke="#8d969c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="274" y="76" font-size="2.6" fill="#cf187d" font-weight="400" text-anchor="end">탐침 2</text>
+<text x="196" y="102.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">L LED 가 켜지면 G 선 끝 → 흰 선 → 21BG 구멍 → GND 가 이어져 있다.</text>
+<text x="196" y="106.4" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">안 켜지면 그 선이나 구멍이 문제다 — 구멍을 옆으로 옮겨 다시 본다.</text>
+<text x="196" y="110.8" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 보드는 건전지를 끄고 AD623 모듈을 꽂기 전에 한다.</text>
+<text x="196" y="115.2" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">끝나면 탐침 두 가닥을 뽑는다 — 지렁이 쪽에 닿으면 약한 직류가 흐른다.</text>
+<text x="12" y="136" font-size="3.6" fill="#172c3b" font-weight="400" text-anchor="start">도통 검사 표 — 위에서부터 차례로</text>
+<rect x="12" y="139.5" width="134" height="5" rx="0" fill="#fdf0f6" stroke="none" stroke-width="0.25"/>
+<text x="14" y="143" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">탐침 1</text>
+<text x="58" y="143" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">탐침 2</text>
+<text x="102" y="143" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">L LED</text>
+<rect x="150" y="139.5" width="134" height="5" rx="0" fill="#fdf0f6" stroke="none" stroke-width="0.25"/>
+<text x="152" y="143" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">탐침 1</text>
+<text x="196" y="143" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">탐침 2</text>
+<text x="240" y="143" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">L LED</text>
+<text x="14" y="149.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">G 선 끝(자극− 에 물리는 쪽)</text>
+<text x="58" y="149.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P0 (12TG)</text>
+<text x="102" y="149.0" font-size="2.6" fill="#008477" font-weight="400" text-anchor="start">켜짐</text>
+<rect x="12" y="150.8" width="134" height="5.4" rx="0" fill="#f6f8fa" stroke="none" stroke-width="0.25"/>
+<text x="14" y="154.4" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">A 핀 끝</text>
+<text x="58" y="154.4" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P3 (18F)</text>
+<text x="102" y="154.4" font-size="2.6" fill="#008477" font-weight="400" text-anchor="start">켜짐</text>
+<text x="14" y="159.8" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">B 핀 끝</text>
+<text x="58" y="159.8" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P4 (11F)</text>
+<text x="102" y="159.8" font-size="2.6" fill="#008477" font-weight="400" text-anchor="start">켜짐</text>
+<rect x="12" y="161.6" width="134" height="5.4" rx="0" fill="#f6f8fa" stroke="none" stroke-width="0.25"/>
+<text x="14" y="165.2" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">A 핀 끝</text>
+<text x="58" y="165.2" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P0</text>
+<text x="102" y="165.2" font-size="2.6" fill="#a7352c" font-weight="400" text-anchor="start">꺼짐 (1 MΩ)</text>
+<text x="14" y="170.6" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">B 핀 끝</text>
+<text x="58" y="170.6" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P0</text>
+<text x="102" y="170.6" font-size="2.6" fill="#a7352c" font-weight="400" text-anchor="start">꺼짐 (1 MΩ)</text>
+<rect x="12" y="172.4" width="134" height="5.4" rx="0" fill="#f6f8fa" stroke="none" stroke-width="0.25"/>
+<text x="14" y="176.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">A 핀 끝</text>
+<text x="58" y="176.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">B 핀 끝</text>
+<text x="102" y="176.0" font-size="2.6" fill="#a7352c" font-weight="400" text-anchor="start">꺼짐</text>
+<text x="152" y="149.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P1 · P2</text>
+<text x="196" y="149.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P0</text>
+<text x="240" y="149.0" font-size="2.6" fill="#a7352c" font-weight="400" text-anchor="start">꺼짐 (잠깐 깜빡임 가능)</text>
+<rect x="150" y="150.8" width="134" height="5.4" rx="0" fill="#f6f8fa" stroke="none" stroke-width="0.25"/>
+<text x="152" y="154.4" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">브레이크아웃 S 핀</text>
+<text x="196" y="154.4" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P0</text>
+<text x="240" y="154.4" font-size="2.6" fill="#008477" font-weight="400" text-anchor="start">켜짐</text>
+<text x="152" y="159.8" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">브레이크아웃 T 핀</text>
+<text x="196" y="159.8" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P6 (28H)</text>
+<text x="240" y="159.8" font-size="2.6" fill="#008477" font-weight="400" text-anchor="start">켜짐</text>
+<rect x="150" y="161.6" width="134" height="5.4" rx="0" fill="#f6f8fa" stroke="none" stroke-width="0.25"/>
+<text x="152" y="165.2" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">자극+ 핀 끝</text>
+<text x="196" y="165.2" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">— (탐침 1 만)</text>
+<text x="240" y="165.2" font-size="2.6" fill="#008477" font-weight="400" text-anchor="start">켜짐 (≈ 90 Ω)</text>
+<text x="152" y="170.6" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">자극− 핀 끝</text>
+<text x="196" y="170.6" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">— (탐침 1 만)</text>
+<text x="240" y="170.6" font-size="2.6" fill="#008477" font-weight="400" text-anchor="start">켜짐</text>
+<rect x="150" y="172.4" width="134" height="5.4" rx="0" fill="#f6f8fa" stroke="none" stroke-width="0.25"/>
+<text x="152" y="176.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">기록 P0</text>
+<text x="196" y="176.0" font-size="2.6" fill="#172c3b" font-weight="400" text-anchor="start">— (탐침 1 만 · GND 점퍼를 꽂은 뒤)</text>
+<text x="240" y="176.0" font-size="2.6" fill="#008477" font-weight="400" text-anchor="start">켜짐</text>
+<text x="12" y="190.0" font-size="2.5" fill="#526674" font-weight="400" text-anchor="start">「꺼짐」 줄에서 켜지면 붙으면 안 되는 곳이 붙은 것이다(예: A 가 GND 에 닿음).</text>
+<text x="12" y="194.2" font-size="2.5" fill="#526674" font-weight="400" text-anchor="start">자극+ · 자극− 핀 끝은 자극기 GND 와 이미 이어져 있어서 탐침 1 만 대면 된다.</text>
+<text x="12" y="205" font-size="2.3" fill="#2467a7" font-weight="400" text-anchor="start">기준: 도면생성/stsy_stim_data.py(TESTER) · stsy_1ch_data.py(PROBES) · 자극기/stsy_stim.ino</text>
+</g></svg>
